@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="music-player">
+      <h1 class="song-name">Song name</h1>
+      <h3 class="artist-name">Artist name</h3>
+      <div class="disk"></div>
+      <div class="song-slider">
+        <input type="range" min="0" max="100" value="0" class="seek-bar" />
+        <span class="current-time">0:00</span>
+        <span class="song-duration"> 0:00</span>
+      </div>
+
+      <div class="controls">
+        <button class="prev-button">
+          <img src="./images/next.png" alt="" />
+        </button>
+        <button class="play-button">
+          <img src="./images/play-button.png" alt="" />
+        </button>
+        <button class="next-button">
+          <img src="./images/next.png" alt="" />
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
